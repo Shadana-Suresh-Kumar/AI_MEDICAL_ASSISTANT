@@ -42,7 +42,7 @@ HEALTH_URL = f"{API_BASE}/health"
 PREDICT_URL = f"{API_BASE}/predict"
 ASSISTANT_URL = f"{API_BASE}/ask-assistant"
 
-FIGURES_DIR = PROJECT_ROOT / "reports" / "figures"
+FIGURES_DIR = PROJECT_ROOT / "reports" 
 
 LOW_RISK_COLOR = "#1B7A43"
 MEDIUM_RISK_COLOR = "#D97706"
