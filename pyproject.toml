@@ -1,2 +1,18 @@
+[project]
+name = "ai-medical-assistant"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "pandas",
+  "numpy",
+  "joblib",
+  "xgboost",
+  "scikit-learn",
+  "requests",
+]
+
 [tool.vercel]
 entrypoint = "api.app:app"
