@@ -13,6 +13,3 @@ dependencies = [
   "scikit-learn",
   "requests",
 ]
-
-[tool.vercel]
-entrypoint = "api.app:app"
